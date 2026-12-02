@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Chính sách quyền riêng tư – Sổ Gia Sư</h1>
-<p class="muted">Có hiệu lực từ ngày 02/12/2026</p>
+<p class="muted">Cập nhật ngày 02/12/2026</p>
 
 <p>Sổ Gia Sư ("ứng dụng", "chúng tôi") giúp gia sư quản lý học sinh, lịch dạy, điểm danh và học phí. Chính sách này giải thích dữ liệu nào được thu thập, dùng vào việc gì và bạn có những quyền gì.</p>
 
@@ -20,6 +20,7 @@
   <li><strong>Thông tin nhận tiền (tùy chọn):</strong> tên ngân hàng, số tài khoản, tên chủ tài khoản – chỉ dùng để in lên tin nhắn nhắc học phí bạn gửi cho phụ huynh.</li>
   <li><strong>Gói Pro:</strong> trạng thái thuê bao và mã giao dịch do Google Play cung cấp. Chúng tôi <em>không</em> nhận hay lưu thông tin thẻ thanh toán.</li>
   <li><strong>Thông báo đẩy:</strong> mã thiết bị (FCM token) để gửi nhắc lịch dạy và học phí, cùng cài đặt thông báo của bạn.</li>
+  <li><strong>Báo cáo lỗi:</strong> khi ứng dụng gặp sự cố, một báo cáo lỗi (diễn biến lỗi, phiên bản ứng dụng, loại máy, phiên bản hệ điều hành và một mã cài đặt ngẫu nhiên) được gửi qua Firebase Crashlytics để chúng tôi sửa lỗi. Báo cáo không chứa tên, email hay dữ liệu học sinh của bạn.</li>
 </ul>
 <p>Ứng dụng không dùng quảng cáo, không theo dõi vị trí, không truy cập danh bạ và không bán dữ liệu cho bất kỳ ai.</p>
 
@@ -28,11 +29,12 @@
   <li>Cung cấp các chức năng của ứng dụng và đồng bộ dữ liệu giữa các thiết bị của bạn.</li>
   <li>Xác thực đăng nhập và bảo vệ tài khoản.</li>
   <li>Gửi thông báo bạn đã bật.</li>
+  <li>Phát hiện và sửa lỗi của ứng dụng.</li>
   <li>Xử lý và xác minh thuê bao Pro.</li>
 </ul>
 
 <h2>3. Lưu trữ và bảo mật</h2>
-<p>Dữ liệu được lưu trên hạ tầng của <strong>Supabase</strong> (cơ sở dữ liệu, đăng nhập) và dùng <strong>Firebase Cloud Messaging</strong> của Google để gửi thông báo. Mọi kết nối đều được mã hóa (HTTPS/TLS). Mỗi tài khoản chỉ đọc và ghi được dữ liệu của chính mình (bảo vệ bằng Row Level Security ở máy chủ).</p>
+<p>Dữ liệu được lưu trên hạ tầng của <strong>Supabase</strong> (cơ sở dữ liệu, đăng nhập) , dùng <strong>Firebase Cloud Messaging</strong> của Google để gửi thông báo và <strong>Firebase Crashlytics</strong> để nhận báo cáo lỗi. Mọi kết nối đều được mã hóa (HTTPS/TLS). Mỗi tài khoản chỉ đọc và ghi được dữ liệu của chính mình (bảo vệ bằng Row Level Security ở máy chủ).</p>
 
 <h2>4. Chia sẻ dữ liệu</h2>
 <p>Chúng tôi chỉ chia sẻ dữ liệu với các nhà cung cấp dịch vụ kể trên, ở mức cần thiết để ứng dụng hoạt động, hoặc khi pháp luật yêu cầu. Nội dung nhắc học phí chỉ được gửi đi khi chính bạn bấm chia sẻ (ví dụ qua Zalo).</p>
